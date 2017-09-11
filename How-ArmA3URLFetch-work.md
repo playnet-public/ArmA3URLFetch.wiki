@@ -14,6 +14,6 @@ So in general we've got the following types which the extension can receive: `re
 2. As we've got a `key`, we can ask the process if its finished - thats the `status` named before.
    `status` returns either `0` or `1`.<br>
    `0` = not finished<br>
-   `1` = finished
-3. If the result is `1`, then the next step can follow.<br>
-   For this step we already sent the wanted request and know that the `status` returned `1`. So we can receive our wanted `result`.
+   `1` = finished<br>
+   If the result is `1`, then the next step can follow.<br>
+3. For this step we already sent the wanted request and know that the `status` returned `1`. So we can receive our wanted `result` with our `key`.
