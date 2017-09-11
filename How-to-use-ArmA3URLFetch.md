@@ -55,6 +55,6 @@ private _result = ("arma3urlfetch" callExtension format["<TYPE->RECV>|%1", _key]
 > *Returns the webpage content of a specific resulted `<key>`*<br>
 > *Please note that once the request was finished and type `RECV` was called once the resulted values can vary.*
 
-#### `HEADER`
+#### `<HEADER>`
 > This header is used by [curl](https://github.com/curl/curl) for evaluating the wanted webpage content.
 > For example you only receive JSON as a result: with `<HEADER>`=`application/json`
