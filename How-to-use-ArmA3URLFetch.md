@@ -18,6 +18,10 @@ waitUntil
 
 private _result = ("arma3urlfetch" callExtension format["<TYPE(RECV)>|%1", _key]); //returns <URL> content
 ```
+or you call the following SQF-function:
+```sqf
+private _result = (["<URL>"] call arma3urlfetch_fnc_getRequest);
+```
 
 ### POST-Request
 ```sqf
@@ -31,6 +35,11 @@ waitUntil
 
 private _result = ("arma3urlfetch" callExtension format["<TYPE(RECV)>|%1", _key]); //returns <URL> content
 ```
+or you call the following SQF-function:
+```sqf
+private _result = (["<URL>", "<POSTITEM-n>", "<...>", "<POSTITEM-n>"] call arma3urlfetch_fnc_postRequest);
+```
+<br>**Note**: These calls and functions listed abovehave to be called in an ArmA 3 scheduled environment to work properly.<br>
 
 ### Explanation
 #### `<URL>`
