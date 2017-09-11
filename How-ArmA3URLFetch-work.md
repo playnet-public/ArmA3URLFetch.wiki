@@ -5,7 +5,7 @@ I know curl is able to use TLS/SSL including `OpenSSL` and others but I didn't g
 Although it is pretty hard to do it on both platforms.
 
 ## "Concept of proof"
-In future I will implement the following system because a simple `call URL->return result` is freezing ArmA 3 for a few milliseconds. This happens because ArmA 3 will wait until the shared or Dynamic library has completed its job.
+In future I will implement the following system because a simple `call URL->return result` is freezing ArmA 3 for a few milliseconds. This happens because ArmA 3 will wait until the shared or dynamic library has completed its job.
 
 Simple structure of the concept:<br>
 As for example [extDB3](https://bitbucket.org/torndeco/extdb3/wiki/Home) is using threads/processes/forks for its work, I will try this also.<br>
