@@ -39,7 +39,7 @@ or you call the following SQF-function:
 ```sqf
 private _result = (["<URL>", "<POSTITEM-n>", "<...>", "<POSTITEM-n>"] call arma3urlfetch_fnc_postRequest);
 ```
-<br>**Note**: These calls and functions listed abovehave to be called in an ArmA 3 scheduled environment to work properly.<br>
+<br>**Note**: These calls and functions listed above have to be called in an ArmA 3 scheduled environment to work properly.<br>
 
 ### Explanation
 #### `<URL>`
