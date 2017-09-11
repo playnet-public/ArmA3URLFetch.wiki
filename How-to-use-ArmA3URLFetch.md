@@ -8,28 +8,28 @@ If you are ingame (ArmA 3 both server and client) you just have to call
 If you are ingame (ArmA 3 both server and client) you have to call
 ### GET-Request
 ```sqf
-private _key = ("arma3urlfetch" callExtension "<TYPE->GET>|<HEADER>|<URL>?index=home");
+private _key = ("arma3urlfetch" callExtension "<TYPE>|<HEADER>|<URL>?index=home");
 
 waitUntil
 {
     uiSleep 0.1;
-    ((parseNumber ("arma3urlfetch" callExtension format["<TYPE->STAT>|%1", _key])) == 1);
+    ((parseNumber ("arma3urlfetch" callExtension format["<TYPE(STAT)>|%1", _key])) == 1);
 };
 
-private _result = ("arma3urlfetch" callExtension format["<TYPE->RECV>|%1", _key]); //returns <URL> content
+private _result = ("arma3urlfetch" callExtension format["<TYPE(RECV)>|%1", _key]); //returns <URL> content
 ```
 
 ### POST-Request
 ```sqf
-private _key = ("arma3urlfetch" callExtension "<TYPE->POST>|<HEADER>|<URL>|<POSTITEM-1>|...|<POSTITEM-n>");
+private _key = ("arma3urlfetch" callExtension "<TYPE>|<HEADER>|<URL>|<POSTITEM-1>|...|<POSTITEM-n>");
 
 waitUntil
 {
     uiSleep 0.1;
-    ((parseNumber ("arma3urlfetch" callExtension format["<TYPE->STAT>|%1", _key])) == 1);
+    ((parseNumber ("arma3urlfetch" callExtension format["<TYPE(STAT)>|%1", _key])) == 1);
 };
 
-private _result = ("arma3urlfetch" callExtension format["<TYPE->RECV>|%1", _key]); //returns <URL> content
+private _result = ("arma3urlfetch" callExtension format["<TYPE(RECV)>|%1", _key]); //returns <URL> content
 ```
 
 ### Explanation
