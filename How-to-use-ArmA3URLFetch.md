@@ -20,7 +20,7 @@ private _result = ("arma3urlfetch" callExtension format["<TYPE(RECV)>|%1", _key]
 ```
 or you call the following SQF-function:
 ```sqf
-private _result = (["<URL>"] call arma3urlfetch_fnc_getRequest);
+private _result = (["<URL>", "<GETITEM-n>", "<...>", "<GETITEM-n>"] call arma3urlfetch_fnc_getRequest);
 ```
 
 ### POST-Request
