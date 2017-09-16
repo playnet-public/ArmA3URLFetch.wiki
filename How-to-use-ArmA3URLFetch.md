@@ -8,7 +8,7 @@ If you are ingame (ArmA 3 both server and client) you just have to call
 If you are ingame (ArmA 3 both server and client) you have to call
 ### GET-Request
 ```sqf
-private _key = ("arma3urlfetch" callExtension "<TYPE>|<HEADER>|<URL>?index=home");
+private _key = ("arma3urlfetch" callExtension "<TYPE>|<HEADER>|<URL>|<GETITEM-1>|...|<GETITEM-n>");
 
 waitUntil
 {
@@ -49,11 +49,14 @@ private _result = (["<URL>", "<POSTITEM-n>", "<...>", "<POSTITEM-n>"] call arma3
 #### `<TYPE>`
 > #### GET
 > A simple http GET request. Format is: `GET|<HEADER>|<URL>`<br>
+> Where `<GETITEM-n>` is in the following format: `valueName=value`<br>
+> Every `<GETITEM-n>` gets automatically encoded after the first `=`<br>
 > *Returns the applicated `key` (int) for the request as string*
 
 > #### POST
 > A simple http POST request. Format is: `POST|<HEADER>|<URL>|<POSTITEM-n>`
 > Where `<POSTITEM-n>` is in the following format: `valueName=value`<br>
+> Every `<POSTITEM-n>` gets automatically encoded after the first `=`<br>
 > *Returns the applicated `key` (int) for the request as string*
 
 > #### STAT
