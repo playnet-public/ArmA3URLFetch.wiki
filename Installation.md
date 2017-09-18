@@ -1,0 +1,1 @@
+I didn't tested it on other machines yet but I think you have to install [Visual C++ Redistributable](https://www.microsoft.com/de-de/download/details.aspx?id=40784) on Windows.
