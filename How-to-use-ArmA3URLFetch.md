@@ -20,7 +20,7 @@ private _result = ("arma3urlfetch" callExtension format["<TYPE(RECV)>|%1", _key]
 ```
 or you call the following SQF-function:
 ```sqf
-private _result = (["<URL>", "<GETITEM-n>", "<...>", "<GETITEM-n>"] call a3uf_common_fnc_getRequest);
+private _result = (["<URL>", "<header>", "<GETITEM-n>", "<...>", "<GETITEM-n>"] call a3uf_common_fnc_getRequest);
 ```
 
 ### POST-Request
@@ -37,7 +37,7 @@ private _result = ("arma3urlfetch" callExtension format["<TYPE(RECV)>|%1", _key]
 ```
 or you call the following SQF-function:
 ```sqf
-private _result = (["<URL>", "<POSTITEM-n>", "<...>", "<POSTITEM-n>"] call a3uf_common_fnc_postRequest);
+private _result = (["<URL>", "<header>", "<POSTITEM-n>", "<...>", "<POSTITEM-n>"] call a3uf_common_fnc_postRequest);
 ```
 <br>**Note (1):** These calls and functions listed above have to be called in an ArmA 3 scheduled environment to work properly.<br>
 **Note (2):** Every new parameter is seperated by a `|`.<br>
