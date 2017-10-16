@@ -3,7 +3,7 @@ With the new version 0.7.5 there is a completely new system. Now ArmA3URLFetch u
 At version 0.7.5 there exists 3 parameters:
 * `#url` which is the url of the request
 * `#method` which is the request method (like GET, POST, e.g.) and
-* `#jsonToArray` which is converts an JSON result of for example from an API to an ArmA 3 array. This array can be selected by the function `a3uf_json_fnc_get` (more in the wiki).
+* `#jsonToArray` which is converts an JSON result (of for example from an API) to an ArmA 3 array. This array can be selected by the function `a3uf_json_fnc_get` (more in the wiki).
 
 ### General request
 So a general request can be done in two ways:
