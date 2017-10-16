@@ -1,10 +1,37 @@
-## How to use in Pre-Release (v0.1 - 0.1.2)
-If you are ingame (ArmA 3 both server and client) you just have to call
+## How to use in 0.7.5 and above
+With the new version 0.7.5 there is a completely new system. Now ArmA3URLFetch uses parameters of the `"" callExtension ["", []];` command ([see this](https://community.bistudio.com/wiki/callExtension#Alternative_Syntax)).
+At version 0.7.5 there exists 3 parameters:
+* `#url` which is the url of the request
+* `#method` which is the request method (like GET, POST, e.g.) and
+* `#jsonToArray` which is converts an JSON result of for example from an API to an ArmA 3 array. This array can be selected by the function `a3uf_json_fnc_get` (more in the wiki).
+
+### General request
+So a general request can be done in two ways:
+The first way is to use our inbuild request function:
 ```sqf
-"arma3urlfetch" callExtensions "<URL>"; //returns content of specified "<URL> result"
+[<url/string>, <method/string>, <params/array of strings>, <jsonToArray/bool>] call a3uf_common_fnc_request;
+```
+or you can use the extension on your own:
+```sqf
+//insert an request
+_res = "arma3urlfetch" callExtension ["RQST", ["#url=<url>", "#method=<method>", "#jsonToArray=<bool>", "otherParam1=22", "otherParam2=test"]];
+//_res = ["<id/int>", <resultCode>, <errorCode>];
+
+//check the status until it is 1, 2 or 3
+//status 2 and 3 are errors
+waitUntil
+{
+    _stat = "arma3urlfetch" callExtension ["STAT", ["<id>"]];
+    //_stat = ["<status/int>", <resultCode>, <errorCode>];
+    ((_stat select 0) != "0");
+};
+
+//request the result
+_res = "arma3urlfetch" callExtension ["RECV", ["<id>"]];
+//_res = ["<result/string(max 10240 chars)", <resultCode>, <errorCode>];
 ```
 
-## How to use in future versions (current date: 11.09.2017)
+## How to use until version 0.7 (current date: 11.09.2017)
 If you are ingame (ArmA 3 both server and client) you have to call
 ### GET-Request
 ```sqf
@@ -41,6 +68,12 @@ private _result = (["<URL>", "<HEADER>", "<POSTITEM-n>", "<...>", "<POSTITEM-n>"
 ```
 <br>**Note (1):** These calls and functions listed above have to be called in an ArmA 3 scheduled environment to work properly.<br>
 **Note (2):** Every new parameter is seperated by a `|`.<br>
+
+## How to use in Pre-Release (v0.1 - 0.1.2)
+If you are ingame (ArmA 3 both server and client) you just have to call
+```sqf
+"arma3urlfetch" callExtensions "<URL>"; //returns content of specified "<URL> result"
+```
 
 ### Explanation
 #### `<URL>`
