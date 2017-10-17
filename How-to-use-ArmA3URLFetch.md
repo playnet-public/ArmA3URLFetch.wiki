@@ -1,5 +1,5 @@
-## How to use in 0.7.5 and above
-With the new version 0.7.5 there is a completely new system. Now ArmA3URLFetch uses parameters of the `"" callExtension ["", []];` command ([see this](https://community.bistudio.com/wiki/callExtension#Alternative_Syntax)).
+## How to use in 0.8 and above
+With the new version 0.8 there is a completely new system. Now ArmA3URLFetch uses parameters of the `"" callExtension ["", []];` command ([see this](https://community.bistudio.com/wiki/callExtension#Alternative_Syntax)).
 At version 0.7.5 there exists 3 parameters:
 * `#url` which is the url of the request
 * `#method` which is the request method (like GET, POST, e.g.) and
