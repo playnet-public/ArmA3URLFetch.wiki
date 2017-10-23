@@ -4,12 +4,12 @@ Here you can find all commands:
 
 Command |
 --- |
-[`ADDCLI`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/3.-Commands#ADDCLI) |
-[`REMCLI`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/3.-Commands#REMCLI) |
-[`SETCLIP`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/3.-Commands#SETCLIP) |
-[`SETCLIH`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/3.-Commands#SETCLIH) |
-[`SENDRQ`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/3.-Commands#SENDRQ) |
-[`GETRQ`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/3.-Commands#GETRQ) |
+[`ADDCLI`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/Commands#ADDCLI) |
+[`REMCLI`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/Commands#REMCLI) |
+[`SETCLIP`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/Commands#SETCLIP) |
+[`SETCLIH`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/Commands#SETCLIH) |
+[`SENDRQ`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/Commands#SENDRQ) |
+[`GETRQ`](https://github.com/TheMysteriousVincent/ArmA3URLFetch/wiki/Commands#GETRQ) |
 
 
 <table>
