@@ -10,4 +10,4 @@ Generally speaking, everything equal or greater than 2 and equal or lower than 2
 Also, everything greater or equal 100 is an HTTP status code.
 If there are custom HTTP status codes lower than 100 used, this mod can not guarantee a successful request.
 
-There is no such as a finished status code because the result set gets removed after the last bytes of a text are received by `GETRQ`.
+There is no such as a 'finished' status code because the result set gets removed after the last bytes of a text are received by `GETRQ`.
