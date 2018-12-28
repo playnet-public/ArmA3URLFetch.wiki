@@ -2,7 +2,7 @@ Here are the current available return codes of this modification:
 
 Return Code | Description
 --- | ---
-0 | The requested **text** is pending.<br>**First**, it indicates that the result buffer is bigger than 10200 bytes.<br>**Second**, it says that there is one more call of `GETRQ` needed to receive the full HTTP server result.
+0 | The requested **text** is pending.<br>**First**, it indicates that the result buffer is bigger than 10200 bytes.<br>**Second**, it says that there is (minimum) one more call of `GETRQ` needed to receive the full HTTP server result.
 1 | The request is currently fetched/pending.
 2 | An error occurred. Currently there is no exact definition for the error. This should be changed in the next versions.
 
