@@ -11,7 +11,7 @@ Return Code | Description
 13 | Missing maximum redirect amount argument
 14 | Missing connection timeout argument
 
-### GETRQ return codes
+### GETRQ, GETST return codes
 Return Code | Description
 --- | ---
 0 | The requested **text** is pending.<br>**First**, it indicates that the result buffer is bigger than 10200 bytes.<br>**Second**, it says that there is (minimum) one more call of `GETRQ` needed to receive the full HTTP server result.
