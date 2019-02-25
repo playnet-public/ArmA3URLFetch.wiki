@@ -25,6 +25,6 @@ ID | Description | Value
 --- | --- | ---
 `#url` | This is the URL of your wanted request. You simply insert your URL as `<value>`. You may have to check if your URL is correct specified. | `<string>`
 `#method` | This is the method of the request. It can be `POST`, `GET`, `PUT`, `DELETE`, `PATCH` and `TRACE`. More about HTTP methods [here](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods). | `<string>`
-`#jsonToArray` | If you await a result in JSON format (like from a RESTAPI), you can decode that object with this command to an ArmA 3 friendly array.<br>As `callExtension` only returns strings, you have to use `parseSimpleArray` on the result to get an ArmA 3 readable array.<br>This command is only active if you enter `true` as `<value>` | `<bool>`
+`#jsonToArray` | If you await a result in JSON format (like from a RESTAPI), you can decode that object with this command to an ArmA 3 friendly array.<br>As `callExtension` only returns strings, you have to use `parseSimpleArray` on the result to get an ArmA 3 readable array.<br>This command applies if attached to the arguments. | None.
 
 That's it for now.
